@@ -1,0 +1,274 @@
+3B KÜTÜPHANE: KAYNAKLAR VE LİSANSLAR
+Bu dosya kütüphaneyle birlikte durmalı ve birlikte dağıtılmalıdır.
+
+- Bu kütüphane için üretildi | Kendi üretimimiz
+  306 öğe: Köy evi (hayatlı), Ahır ve samanlık, Köy çeşmesi, Küçük köy camisi, Osmanlı konağı, Bakkal dükkânı, Kahvehane (dış cephe), Berber dükkânı, 1970'ler apartmanı, Modern bina, Cadde kesiti (asfalt, kaldırım, bordür), Taş döşeli sokak, Sokak lambası (modern), Sokak lambası (dökme demir), Otobüs durağı, Taş köprü, Kale duvarı (mazgallı), Kale kulesi, Kale salonu (taht salonu), Antik tapınak (Dor düzeni), Kovboy kasabası cephesi, Kütük ev (orman kulübesi), Yıkık ev, Mezarlık, Osmanlı mezar taşı (kavuklu) ve benzerleri
+
+- Bu kütüphane için modellendi | Kendi üretimimiz
+  181 öğe: Eski anahtarlar, Çifte av tüfeği (aksesuar), Kristal avize, Oymalı duvar aynası, Bağlama (saz), Balta, Baston, Deri bavul, Ahşap beşik, Masaüstü bilgisayar (tüplü ekran), Buzdolabı, İnce belli çay bardağı, Çelik çaydanlık, Bakır cezve, Daktilo, Asma davul ve tokmak, Açık defter ve dolma kalem, Ahşap elbise dolabı, Dosya ve evrak, Duşakabin, Somun ekmek, Futbol topu, Gemici feneri, Eski gazete, Halat kangalı ve benzerleri
+
+- Microsoft (Rocketbox) | MIT | https://github.com/microsoft/Microsoft-Rocketbox
+  80 öğe: Eyerli doru at, Doru at, Kır at, Eyerli kula at, Kula at, Yağız at, Boğa, Çift hörgüçlü deve, Tek hörgüçlü deve, Domuz, Boz eşek, Horoz, Siyah alaca inek, Kızıl alaca inek, Karaca, Ak kaz, Boz kaz, Ak keçi, Boz keçi, Kıl keçisi, Kara koyun, Koyun, Dişi ördek, Yeşilbaş ördek, Serçe ve benzerleri
+
+- Rocketbox / Microsoft | MIT | https://github.com/microsoft/Microsoft-Rocketbox
+  70 öğe: Duruyor, Duruyor, Yürüyor, Yürüyor, Koşuyor, Konuşuyor, Konuşuyor, Dinliyor, Sandalyede oturuyor, Sandalyede oturuyor, El sallıyor, Hızlı yürüyor, Ağır yürüyor, Sarhoş yürüyor, Yaralı, topallıyor, Yaralı, topallıyor, Kabadayı yürüyüşü, Gezinerek yürüyor, Kendinden emin yürüyor, Koşuyor, Hızla kaçıyor, Yaralı koşuyor, Sağa dönüyor, Sola dönüyor, Oturuyor (iniş) ve benzerleri
+
+- Daniel Greenheck (ez-tree) dal/kabuk dokuları; ağaç biçimi bu kütüphane için üretildi | MIT | https://github.com/dgreenheck/ez-tree
+  24 öğe: Meşe, Meşe, sonbahar, Dişbudak, Huş ağacı, Huş ağacı, sonbahar, Kavak, Salkım söğüt, Çınar, Çınar, sonbahar, Zeytin ağacı, Servi (selvi), Çam (sarıçam), Ladin, Karlı ladin, Genç ladin, Meyve ağacı, Çiçekli meyve ağacı, Kuru ağaç, Palmiye, Çalı, Büyük çalı, Kuru çalı, Bitki çit, Sarmaşık (duvar için)
+
+- Kütüphane için yapıldı (Claude) | özgün (kütüphanenin kendi yapımı)
+  21 öğe: Çakal, Kangal köpeği, Av köpeği, Çoban köpeği (Alman kurdu), Sokak köpeği, Kurt, Kızıl tilki, Aslan, Dişi aslan, Kaplan, Leopar, Kara panter, Puma, Tekir kedi, Sarı kedi, Kara kedi, Boz ayı, Kutup ayısı, Yaban tavşanı, Fare, Timsah
+
+- civ-clone / dom111 | CC0 | https://github.com/civ-clone/models-realistic-cc0
+  14 öğe: Pardösülü, fötr şapkalı kadın, Kayaklı dağ askeri, Kamuflajlı tüfekli asker, Maskeli direnişçi, Üç köşe şapkalı atlı asker, Göçmen ailesi ve el arabası, Atlı haçlı askeri, Mantar şapkalı kâşif, Plan taşıyan baretli mühendis, Mavi ceketli eski piyade, İlk çağ savaşçısı, Atlı şövalye, Atlı süvari, Fitilli tüfekli asker
+
+- CMU Graphics Lab Motion Capture Database (BVH: Bruce Hahne) | CMU: araştırma ve ticari projelerde serbest | https://github.com/una-dinosauria/cmu-mocap
+  14 öğe: Yere yatıyor, Uyuyor, Yerden kalkıyor, Vurulup düşüyor, Dövüşüyor, Dövüşüyor, Yumruk atıyor, Tekme atıyor, Darbe alıyor, Merdiven çıkıyor, Merdiven iniyor, Diz çöküyor, Sarılıyorlar, Sarılıyorlar
+
+- civ.one models-realistic-cc0 | CC0 1.0 | https://github.com/civ-clone
+  5 öğe: Bombardıman uçağı, Küçük yelkenli, Yelkenli savaş gemisi (kalyon), Yük gemisi, Zırhlı savaş gemisi
+
+- Babylon.js Assets | CC-BY 4.0 | https://github.com/BabylonJS/Assets
+  5 öğe: Bayrak balığı, Köpek balığı, Mavi cerrah balığı, Palyaço balığı, Sarı cerrah balığı
+
+- Shopify / Google model-viewer | Apache 2.0 | https://github.com/google/model-viewer
+  4 öğe: Deri dinlenme koltuğu ve ayaklığı, Mutfak mikseri, Oyuncak tren, Kano
+
+- Babylon.js katkıcıları | CC BY 4.0 | https://github.com/BabylonJS/Assets
+  3 öğe: Eski masa vantilatörü, Yanıcı madde varili, Uçan daire
+
+- Microsoft Rocketbox gövdesi üstüne bu kütüphane için yontuldu | MIT | https://github.com/microsoft/Microsoft-Rocketbox
+  6 öğe: Bizon, Boynuzlu geyik, Ren geyiği, Mermer büst (anonim, sakallı bilge), Mermer heykel (drapeli, giyimli kadın), Müze salonu (iç mekân, eserli)
+
+- NASA | Kamu malı (ABD hükümeti eseri) | https://github.com/nasa/NASA-3D-Resources
+  2 öğe: Ay iniş aracı, Astronot
+
+- Microsoft | CC0 1.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Avocado
+  1 öğe: Avokado
+
+- James Ray Cock | CC0 1.0 | https://polyhaven.com/a/outdoor_table_chair_set_01
+  1 öğe: Bahçe masası ve sandalyeleri
+
+- Kirill Sannikov | CC0 1.0 | https://polyhaven.com/a/painted_wooden_bench
+  1 öğe: Ahşap bank
+
+- Flo Tasser | CC0 1.0 | https://polyhaven.com/a/metal_stool_03
+  1 öğe: Bar taburesi
+
+- Eric Chadwick, Sean Thomas | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CommercialRefrigerator
+  1 öğe: Cam kapılı içecek dolabı
+
+- Poly Haven, and Eric Chadwick | CC0 1.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/DiffuseTransmissionTeacup
+  1 öğe: Porselen çay fincanı
+
+- James Ray Cock | CC0 1.0 | https://polyhaven.com/a/hanging_picture_frame_03
+  1 öğe: Küçük çerçeve
+
+- Patrik Pangerl | CC0 1.0 | https://polyhaven.com/a/modern_wooden_cabinet
+  1 öğe: Alçak dolap (konsol)
+
+- sbtron, Frank Galligan | CC0 1.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Lantern
+  1 öğe: Ahşap direkli fener
+
+- Eric Chadwick | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SunglassesKhronos
+  1 öğe: Güneş gözlüğü
+
+- Vladimir Petkovic | CC0 1.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ScatteringSkull
+  1 öğe: Kafatası
+
+- Microsoft | CC0 1.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BoomBox
+  1 öğe: Kasetçalar
+
+- Eric Chadwick | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/GlassBrokenWindow
+  1 öğe: Kırık camlı pencere
+
+- John Malcolm | CC0 1.0 | https://polyhaven.com/a/book_encyclopedia_set_01
+  1 öğe: Kitap dizisi
+
+- Kuutti Siitonen | CC0 1.0 | https://polyhaven.com/a/mid_century_lounge_chair
+  1 öğe: Dinlenme koltuğu
+
+- Kirill Sannikov | CC0 1.0 | https://polyhaven.com/a/sofa_02
+  1 öğe: İkili koltuk
+
+- Eric Chadwick | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/GlamVelvetSofa
+  1 öğe: Kadife kanepe
+
+- Kirill Sannikov | CC0 1.0 | https://polyhaven.com/a/ArmChair_01
+  1 öğe: Klasik berjer
+
+- Vibrant Nordic | CC0 1.0 | https://polyhaven.com/a/modern_arm_chair_01
+  1 öğe: Tekli koltuk
+
+- Fran Calvente | CC0 1.0 | https://polyhaven.com/a/sofa_03
+  1 öğe: Üçlü koltuk
+
+- Eric Chadwick | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/PotOfCoals
+  1 öğe: Kor dolu kap
+
+- Eric Chadwick | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AnisotropyBarnLamp
+  1 öğe: Ahır tipi duvar lambası
+
+- DGG | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/LightsPunctualLamp
+  1 öğe: Ayaklı lamba
+
+- James Ray Cock | CC0 1.0 | https://polyhaven.com/a/modern_ceiling_lamp_01
+  1 öğe: Tavan lambası
+
+- Kuutti Siitonen | CC0 1.0 | https://polyhaven.com/a/hanging_industrial_lamp
+  1 öğe: Sanayi tipi tavan lambası
+
+- Eric Chadwick | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/StainedGlassLamp
+  1 öğe: Vitray abajur
+
+- zamdreamer, Eric Chadwick | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/MandarinOrange
+  1 öğe: Mandalina
+
+- Ulan Cabanilla | CC0 1.0 | https://polyhaven.com/a/round_wooden_table_02
+  1 öğe: Yuvarlak masa
+
+- Microsoft | CC0 1.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/WaterBottle
+  1 öğe: Matara
+
+- Ethan Place | CC0 1.0 | https://polyhaven.com/a/SchoolChair_01
+  1 öğe: Okul sandalyesi
+
+- Guido Odendahl, Eric Chadwick | CC0 1.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar
+  1 öğe: Oyuncak araba
+
+- Caspian Fortune | CC0 1.0 | https://polyhaven.com/a/Ottoman_01
+  1 öğe: Yuvarlak puf
+
+- Eric Chadwick | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SpecularSilkPouf
+  1 öğe: İpek puf
+
+- James Ray Cock | CC0 1.0 | https://polyhaven.com/a/steel_frame_shelves_02
+  1 öğe: Çelik raf
+
+- James Ray Cock | CC0 1.0 | https://polyhaven.com/a/wooden_display_shelves_01
+  1 öğe: Meşe raf
+
+- Ulan Cabanilla | CC0 1.0 | https://polyhaven.com/a/steel_frame_shelves_03
+  1 öğe: Modern raf
+
+- James Ray Cock | CC0 1.0 | https://polyhaven.com/a/planter_box_01
+  1 öğe: Alçak çiçeklik
+
+- Rico Cilliers | CC0 1.0 | https://polyhaven.com/a/potted_plant_02
+  1 öğe: Saksı bitkisi (geniş)
+
+- James Ray Cock | CC0 1.0 | https://polyhaven.com/a/potted_plant_04
+  1 öğe: Küçük saksı bitkisi
+
+- Rico Cilliers | CC0 1.0 | https://polyhaven.com/a/potted_plant_01
+  1 öğe: Saksı bitkisi (uzun)
+
+- James Ray Cock | CC0 1.0 | https://polyhaven.com/a/planter_box_02
+  1 öğe: Uzun çiçeklik
+
+- James Ray Cock | CC0 1.0 | https://polyhaven.com/a/dining_chair_02
+  1 öğe: Ahşap sandalye
+
+- Eric Chadwick | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ChairDamaskPurplegold
+  1 öğe: Damasko kumaş sandalye
+
+- Eric Chadwick | CC0 1.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SheenChair
+  1 öğe: Kumaş kaplı sandalye
+
+- MaterialX Project, Ed Mackey | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ABeautifulGame
+  1 öğe: Satranç takımı
+
+- Amin | CC0 1.0 | https://polyhaven.com/a/modern_coffee_table_01
+  1 öğe: Orta sehpa
+
+- Ulan Cabanilla | CC0 1.0 | https://polyhaven.com/a/industrial_coffee_table
+  1 öğe: Sanayi tipi sehpa
+
+- James Ray Cock | CC0 1.0 | https://polyhaven.com/a/side_table_tall_01
+  1 öğe: Yüksek yan sehpa
+
+- James Ray Cock | CC0 1.0 | https://polyhaven.com/a/side_table_01
+  1 öğe: Yan sehpa
+
+- Ulan Cabanilla | CC0 1.0 | https://polyhaven.com/a/coffee_table_round_01
+  1 öğe: Yuvarlak sehpa
+
+- Shopify | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/MaterialsVariantsShoe
+  1 öğe: Spor ayakkabı
+
+- James Ray Cock | CC0 1.0 | https://polyhaven.com/a/hanging_picture_frame_01
+  1 öğe: Dikey tablo
+
+- James Ray Cock | CC0 1.0 | https://polyhaven.com/a/hanging_picture_frame_02
+  1 öğe: Yatay tablo
+
+- hinndia, Rob Tuytel | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/TrafficCone
+  1 öğe: Trafik konisi
+
+- Eric Chadwick, Rico Cilliers | CC0 1.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/GlassVaseFlowers
+  1 öğe: Çiçekli cam vazo
+
+- Rico Cilliers | CC0 1.0 | https://polyhaven.com/a/brass_vase_01
+  1 öğe: Pirinç vazo
+
+- James Ray Cock | CC0 1.0 | https://polyhaven.com/a/ceramic_vase_01
+  1 öğe: Seramik vazo
+
+- James Ray Cock | CC0 1.0 | https://polyhaven.com/a/ceramic_vase_03
+  1 öğe: Uzun vazo
+
+- Serhii Khromov | CC0 1.0 | https://polyhaven.com/a/throw_pillows_01
+  1 öğe: Kırlentler
+
+- Eric Chadwick | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/IridescentDishWithOlives
+  1 öğe: Zeytin tabağı
+
+- Eric Chadwick | CC BY 4.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+  1 öğe: Spor araba
+
+- Michael Pavlovic, Norbert Nopper | CC0 1.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SciFiHelmet
+  1 öğe: Bilimkurgu miğferi
+
+- Gary Hsu | CC0 1.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/FlightHelmet
+  1 öğe: Havacı başlığı ve gözlüğü
+
+- Microsoft | CC0 1.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Corset
+  1 öğe: Korse (mankende)
+
+- Maximillan Kamps | CC0 1.0 | https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AntiqueCamera
+  1 öğe: Antika körüklü fotoğraf makinesi
+
+- Microsoft (Khronos glTF örnekleri) | CC0 | https://github.com/KhronosGroup/glTF-Sample-Assets
+  1 öğe: Levrek (iri)
+
+- Bu proje (anahtar kare + ters kinematik) | kendi üretim
+  1 öğe: Sürünüyor
+
+İNSAN GÖVDESİ VE GİYSİLER: MakeHuman topluluğu, CC0.
+YÜZ BİÇİMLERİ: ICT-FaceKit, MIT. Copyright (c) 2020 USC Institute for Creative Technologies.
+TEN DOKULARI: CharMorph / Vitruvian, CC0.
+ÇİZİM MOTORU: three.js, MIT. Copyright (c) 2010-2025 three.js authors.
+ARAÇ: meshoptimizer, MIT. Copyright (c) 2016-2025 Arseny Kapoulkine.
+
+MIT LİSANS METNİ
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

@@ -1,0 +1,734 @@
+{
+"aciklama": "Bağlama duruşunda her eklemin dönüşü birimdir (dünya eksenleri, +Y yukarı, +Z ön). Klipler bu eklemlerin yerel dönüşlerini mutlak olarak verir. Kalça konumu metredir; başka boyda kişi için (kalça-ayak bileği yüksekliği)/kalcaBilek ile çarpın.",
+"kalcaBilek": 0.8556424999999999,
+"kemikler": [
+{
+"ad": "Hips",
+"ust": null,
+"bas": [
+0.0013,
+0.92545,
+0.01891
+],
+"kuyruk": [
+0.0,
+1.0305,
+0.02416
+]
+},
+{
+"ad": "Spine",
+"ust": "Hips",
+"bas": [
+0.0,
+1.0305,
+0.02416
+],
+"kuyruk": [
+0.0,
+1.13301,
+0.01078
+]
+},
+{
+"ad": "Spine1",
+"ust": "Spine",
+"bas": [
+0.0,
+1.13301,
+0.01078
+],
+"kuyruk": [
+0.0,
+1.25428,
+-0.01692
+]
+},
+{
+"ad": "Spine2",
+"ust": "Spine1",
+"bas": [
+0.0,
+1.25428,
+-0.01692
+],
+"kuyruk": [
+-0.0,
+1.43066,
+0.00693
+]
+},
+{
+"ad": "Neck",
+"ust": "Spine2",
+"bas": [
+-0.0,
+1.43066,
+0.00693
+],
+"kuyruk": [
+0.0,
+1.48656,
+-9e-05
+]
+},
+{
+"ad": "Head",
+"ust": "Neck",
+"bas": [
+0.00136,
+1.48082,
+0.02278
+],
+"kuyruk": [
+0.0,
+1.67774,
+0.02279
+]
+},
+{
+"ad": "LeftShoulder",
+"ust": "Spine2",
+"bas": [
+0.06313,
+1.40134,
+0.01738
+],
+"kuyruk": [
+0.17179,
+1.33648,
+0.02115
+]
+},
+{
+"ad": "LeftArm",
+"ust": "LeftShoulder",
+"bas": [
+0.17179,
+1.33648,
+0.02115
+],
+"kuyruk": [
+0.33436,
+1.15421,
+0.02199
+]
+},
+{
+"ad": "LeftForeArm",
+"ust": "LeftArm",
+"bas": [
+0.33436,
+1.15421,
+0.02199
+],
+"kuyruk": [
+0.45603,
+1.03059,
+0.18379
+]
+},
+{
+"ad": "LeftHand",
+"ust": "LeftForeArm",
+"bas": [
+0.45603,
+1.03059,
+0.18379
+],
+"kuyruk": [
+0.4972,
+0.97484,
+0.24221
+]
+},
+{
+"ad": "LeftUpLeg",
+"ust": "Hips",
+"bas": [
+0.10262,
+0.8768,
+0.00674
+],
+"kuyruk": [
+0.14397,
+0.47765,
+0.03931
+]
+},
+{
+"ad": "LeftLeg",
+"ust": "LeftUpLeg",
+"bas": [
+0.14397,
+0.47765,
+0.03931
+],
+"kuyruk": [
+0.18124,
+0.06981,
+0.02432
+]
+},
+{
+"ad": "LeftFoot",
+"ust": "LeftLeg",
+"bas": [
+0.18124,
+0.06981,
+0.02432
+],
+"kuyruk": [
+0.17875,
+0.02648,
+0.15963
+]
+},
+{
+"ad": "LeftToeBase",
+"ust": "LeftFoot",
+"bas": [
+0.17875,
+0.02648,
+0.15963
+],
+"kuyruk": [
+0.1816,
+0.01231,
+0.20987
+]
+},
+{
+"ad": "LeftHandThumb1",
+"ust": "LeftHand",
+"bas": [
+0.45776,
+1.02349,
+0.2283
+],
+"kuyruk": [
+0.43616,
+1.01454,
+0.24926
+]
+},
+{
+"ad": "LeftHandThumb2",
+"ust": "LeftHandThumb1",
+"bas": [
+0.43616,
+1.01454,
+0.24926
+],
+"kuyruk": [
+0.42338,
+1.00088,
+0.28078
+]
+},
+{
+"ad": "LeftHandThumb3",
+"ust": "LeftHandThumb2",
+"bas": [
+0.42338,
+1.00088,
+0.28078
+],
+"kuyruk": [
+0.41814,
+0.9829,
+0.30212
+]
+},
+{
+"ad": "LeftHandIndex1",
+"ust": "LeftHand",
+"bas": [
+0.48442,
+0.9902,
+0.27912
+],
+"kuyruk": [
+0.48765,
+0.97481,
+0.29998
+]
+},
+{
+"ad": "LeftHandIndex2",
+"ust": "LeftHandIndex1",
+"bas": [
+0.48765,
+0.97481,
+0.29998
+],
+"kuyruk": [
+0.48705,
+0.95824,
+0.3166
+]
+},
+{
+"ad": "LeftHandIndex3",
+"ust": "LeftHandIndex2",
+"bas": [
+0.48705,
+0.95824,
+0.3166
+],
+"kuyruk": [
+0.4833,
+0.93798,
+0.33426
+]
+},
+{
+"ad": "LeftHandMiddle1",
+"ust": "LeftHand",
+"bas": [
+0.50091,
+0.97931,
+0.26111
+],
+"kuyruk": [
+0.50809,
+0.9527,
+0.28184
+]
+},
+{
+"ad": "LeftHandMiddle2",
+"ust": "LeftHandMiddle1",
+"bas": [
+0.50809,
+0.9527,
+0.28184
+],
+"kuyruk": [
+0.51059,
+0.93112,
+0.29904
+]
+},
+{
+"ad": "LeftHandMiddle3",
+"ust": "LeftHandMiddle2",
+"bas": [
+0.51059,
+0.93112,
+0.29904
+],
+"kuyruk": [
+0.51036,
+0.90831,
+0.31405
+]
+},
+{
+"ad": "LeftHandRing1",
+"ust": "LeftHand",
+"bas": [
+0.50832,
+0.97158,
+0.24388
+],
+"kuyruk": [
+0.51765,
+0.94644,
+0.2581
+]
+},
+{
+"ad": "LeftHandRing2",
+"ust": "LeftHandRing1",
+"bas": [
+0.51765,
+0.94644,
+0.2581
+],
+"kuyruk": [
+0.52203,
+0.92547,
+0.27085
+]
+},
+{
+"ad": "LeftHandRing3",
+"ust": "LeftHandRing2",
+"bas": [
+0.52203,
+0.92547,
+0.27085
+],
+"kuyruk": [
+0.52432,
+0.90101,
+0.28208
+]
+},
+{
+"ad": "LeftHandPinky1",
+"ust": "LeftHand",
+"bas": [
+0.5098,
+0.96242,
+0.22437
+],
+"kuyruk": [
+0.51579,
+0.94328,
+0.23182
+]
+},
+{
+"ad": "LeftHandPinky2",
+"ust": "LeftHandPinky1",
+"bas": [
+0.51579,
+0.94328,
+0.23182
+],
+"kuyruk": [
+0.51778,
+0.92871,
+0.23773
+]
+},
+{
+"ad": "LeftHandPinky3",
+"ust": "LeftHandPinky2",
+"bas": [
+0.51778,
+0.92871,
+0.23773
+],
+"kuyruk": [
+0.5201,
+0.91005,
+0.24462
+]
+},
+{
+"ad": "RightShoulder",
+"ust": "Spine2",
+"bas": [
+-0.05752,
+1.39578,
+0.01676
+],
+"kuyruk": [
+-0.17179,
+1.33648,
+0.02115
+]
+},
+{
+"ad": "RightArm",
+"ust": "RightShoulder",
+"bas": [
+-0.17179,
+1.33648,
+0.02115
+],
+"kuyruk": [
+-0.33436,
+1.15421,
+0.02199
+]
+},
+{
+"ad": "RightForeArm",
+"ust": "RightArm",
+"bas": [
+-0.33436,
+1.15421,
+0.02199
+],
+"kuyruk": [
+-0.45603,
+1.03059,
+0.18379
+]
+},
+{
+"ad": "RightHand",
+"ust": "RightForeArm",
+"bas": [
+-0.45603,
+1.03059,
+0.18379
+],
+"kuyruk": [
+-0.4891,
+0.98058,
+0.23742
+]
+},
+{
+"ad": "RightUpLeg",
+"ust": "Hips",
+"bas": [
+-0.10262,
+0.8768,
+0.00674
+],
+"kuyruk": [
+-0.14397,
+0.47765,
+0.03931
+]
+},
+{
+"ad": "RightLeg",
+"ust": "RightUpLeg",
+"bas": [
+-0.14397,
+0.47765,
+0.03931
+],
+"kuyruk": [
+-0.18124,
+0.06981,
+0.02432
+]
+},
+{
+"ad": "RightFoot",
+"ust": "RightLeg",
+"bas": [
+-0.18124,
+0.06981,
+0.02432
+],
+"kuyruk": [
+-0.17875,
+0.02648,
+0.15963
+]
+},
+{
+"ad": "RightToeBase",
+"ust": "RightFoot",
+"bas": [
+-0.17875,
+0.02648,
+0.15963
+],
+"kuyruk": [
+-0.1816,
+0.01231,
+0.20987
+]
+},
+{
+"ad": "RightHandThumb1",
+"ust": "RightHand",
+"bas": [
+-0.45776,
+1.02349,
+0.2283
+],
+"kuyruk": [
+-0.43616,
+1.01454,
+0.24926
+]
+},
+{
+"ad": "RightHandThumb2",
+"ust": "RightHandThumb1",
+"bas": [
+-0.43616,
+1.01454,
+0.24926
+],
+"kuyruk": [
+-0.42338,
+1.00088,
+0.28078
+]
+},
+{
+"ad": "RightHandThumb3",
+"ust": "RightHandThumb2",
+"bas": [
+-0.42338,
+1.00088,
+0.28078
+],
+"kuyruk": [
+-0.41814,
+0.9829,
+0.30212
+]
+},
+{
+"ad": "RightHandIndex1",
+"ust": "RightHand",
+"bas": [
+-0.48442,
+0.9902,
+0.27912
+],
+"kuyruk": [
+-0.48765,
+0.97481,
+0.29998
+]
+},
+{
+"ad": "RightHandIndex2",
+"ust": "RightHandIndex1",
+"bas": [
+-0.48765,
+0.97481,
+0.29998
+],
+"kuyruk": [
+-0.48705,
+0.95824,
+0.3166
+]
+},
+{
+"ad": "RightHandIndex3",
+"ust": "RightHandIndex2",
+"bas": [
+-0.48705,
+0.95824,
+0.3166
+],
+"kuyruk": [
+-0.4833,
+0.93798,
+0.33426
+]
+},
+{
+"ad": "RightHandMiddle1",
+"ust": "RightHand",
+"bas": [
+-0.50091,
+0.97931,
+0.26111
+],
+"kuyruk": [
+-0.50809,
+0.9527,
+0.28184
+]
+},
+{
+"ad": "RightHandMiddle2",
+"ust": "RightHandMiddle1",
+"bas": [
+-0.50809,
+0.9527,
+0.28184
+],
+"kuyruk": [
+-0.51059,
+0.93112,
+0.29904
+]
+},
+{
+"ad": "RightHandMiddle3",
+"ust": "RightHandMiddle2",
+"bas": [
+-0.51059,
+0.93112,
+0.29904
+],
+"kuyruk": [
+-0.51036,
+0.90831,
+0.31405
+]
+},
+{
+"ad": "RightHandRing1",
+"ust": "RightHand",
+"bas": [
+-0.50832,
+0.97158,
+0.24388
+],
+"kuyruk": [
+-0.51765,
+0.94644,
+0.2581
+]
+},
+{
+"ad": "RightHandRing2",
+"ust": "RightHandRing1",
+"bas": [
+-0.51765,
+0.94644,
+0.2581
+],
+"kuyruk": [
+-0.52203,
+0.92547,
+0.27085
+]
+},
+{
+"ad": "RightHandRing3",
+"ust": "RightHandRing2",
+"bas": [
+-0.52203,
+0.92547,
+0.27085
+],
+"kuyruk": [
+-0.52432,
+0.90101,
+0.28208
+]
+},
+{
+"ad": "RightHandPinky1",
+"ust": "RightHand",
+"bas": [
+-0.5098,
+0.96242,
+0.22437
+],
+"kuyruk": [
+-0.51579,
+0.94328,
+0.23182
+]
+},
+{
+"ad": "RightHandPinky2",
+"ust": "RightHandPinky1",
+"bas": [
+-0.51579,
+0.94328,
+0.23182
+],
+"kuyruk": [
+-0.51778,
+0.92871,
+0.23773
+]
+},
+{
+"ad": "RightHandPinky3",
+"ust": "RightHandPinky2",
+"bas": [
+-0.51778,
+0.92871,
+0.23773
+],
+"kuyruk": [
+-0.5201,
+0.91005,
+0.24462
+]
+}
+]
+}
